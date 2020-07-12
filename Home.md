@@ -24,4 +24,3 @@ OntoGen is built as a library for handling generation and is wrapped as an OntoA
 1. Schema Selection - The system must **choose a correct schema** from the schema repository to initiate generation. 
 1. Lexicalization - The system must **choose an appropriate word for each schema element** and manage lexical features for the schema and its elements. 
 1. Realization - The system must make correct calls to SimpleNLG to **generate morphologically, orthographically, and grammatically correct language**. 
-
